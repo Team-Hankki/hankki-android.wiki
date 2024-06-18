@@ -32,8 +32,9 @@
 3. 작업하기
     - `유형 #번호: what`
     - commit 예시 (Feature #번호: what)
+<img width="553" alt="image" src="https://github.com/Team-Hankki/hankki-android/assets/52882799/a8f0ef89-6b16-4d98-8dad-eae5f39120b1">
 
-![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/ea184fbc-db11-4ee4-9617-c46594a679da/ee3a3e79-5bf3-4d46-8dda-2815910465e0/Untitled.png)
+
 
 4. PR 올리기
     - `[유형/#번호] what`
