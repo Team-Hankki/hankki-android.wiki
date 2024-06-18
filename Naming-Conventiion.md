@@ -22,6 +22,9 @@ name을 상세하게 혹은 단어 그 자체로
 `<string name="bookmark">북마크</string>`   
 `<string name="error_message_network">네트워크 연결이 원활하지 않습니다</string>`
 
+
+</br>
+</br>
 # Kotlin 네이밍
 
 ## `Class & Interface`
