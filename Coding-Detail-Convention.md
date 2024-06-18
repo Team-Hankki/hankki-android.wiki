@@ -74,7 +74,7 @@ ImmutableList를 활용해봐용
 
 ## Compose 파라미터 선언 방식 지키기
 
-[[이걸](https://www.notion.so/Android-5b0ed68fcd674030876cbb0194881f79?pvs=21)](https://www.notion.so/Android-5b0ed68fcd674030876cbb0194881f79?pvs=21) 참고해주세용
+[Link](https://android.googlesource.com/platform/frameworks/support/+/androidx-main/compose/docs/compose-component-api-guidelines.md#:~:text=Modifiers%20should%20come%20as%20a,most%20layout%20in%20the%20implementation.) 참고해주세용
 
 ## 리플렉션 사용하기
 
